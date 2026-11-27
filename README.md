@@ -2,6 +2,32 @@
 
 VonaTa adalah sebuah aplikasi e-commerce berbasis web yang dirancang khusus untuk memasarkan dan menjual produk kerajinan tangan tradisional Batak, yaitu Ulos dan Songket. Aplikasi ini bertujuan untuk melestarikan budaya sekaligus memudahkan pelanggan dalam mendapatkan produk tenun berkualitas tinggi secara online.
 
+## 📸 Tampilan Antarmuka (Screenshots)
+
+### 🏠 Halaman Utama
+![Home Page](screenshots/01_home.png)
+
+### 🛍️ Daftar Produk
+![Produk Page](screenshots/02_produk.png)
+
+### 🔐 Halaman Login
+![Login Page](screenshots/03_login.png)
+
+### 📝 Halaman Register
+![Register Page](screenshots/04_register.png)
+
+### ℹ️ Halaman About
+![About Page](screenshots/05_about.png)
+
+### 🧵 Kategori Adat
+![Kategori Adat](screenshots/06_kategori_adat.png)
+
+### 👗 Kategori Fashion
+![Kategori Fashion](screenshots/07_kategori_fashion.png)
+
+### 🛡️ Admin Login
+![Admin Login](screenshots/08_admin_login.png)
+
 ## 🚀 Fitur Utama
 
 Aplikasi ini dibagi menjadi dua modul utama: Halaman Pengunjung (User) dan Panel Admin.
